@@ -2,7 +2,7 @@
 
 # Hi, I'm Ankur 👋
 
-### Building practical tools for learning, Assam/APSC preparation & faceless content creation
+### Building practical web tools for learning & faceless content creation
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Ankurkhan&style=flat-square&color=38bdf8)
 
@@ -14,7 +14,6 @@
 
 | Project | What it does | Tech |
 | --- | --- | --- |
-| **[APSC Study Tracker](https://github.com/Ankurkhan/apsc-study-tracker)** | Track Prelims + Mains priority topics, progress and daily study time | HTML · CSS · JS |
 | **[Assam GK Quiz](https://github.com/Ankurkhan/assam-gk-quiz)** | Practise Assam history, geography & culture with instant explanations | HTML · CSS · JS |
 | **[Faceless Video Idea Generator](https://github.com/Ankurkhan/faceless-video-idea-generator)** | Original hands-only short-video ideas: hook, props, twist & caption | HTML · CSS · JS |
 | **[Password Generator](https://github.com/Ankurkhan/password-generator)** | Strong random passwords with strength meter, generated in your browser | HTML · CSS · JS |
@@ -29,7 +28,7 @@
 
 ## 🎯 Focus Areas
 
-- 📚 **APSC preparation** — Assam history, geography, polity & current affairs
+- 🧰 **Web utilities** — small tools people can use every day
 - 🎬 **Faceless content creation** — original short-video ideas and tools
 - 💻 **Web development basics** — small, useful tools, improved step by step
 
