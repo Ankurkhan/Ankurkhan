@@ -17,6 +17,7 @@
 | **[Assam GK Quiz](https://github.com/Ankurkhan/assam-gk-quiz)** | Practise Assam history, geography & culture with instant explanations | HTML · CSS · JS |
 | **[Faceless Video Idea Generator](https://github.com/Ankurkhan/faceless-video-idea-generator)** | Original hands-only short-video ideas: hook, props, twist & caption | HTML · CSS · JS |
 | **[Password Generator](https://github.com/Ankurkhan/password-generator)** | Strong random passwords with strength meter, generated in your browser | HTML · CSS · JS |
+| **[QR Code Generator](https://github.com/Ankurkhan/qr-code-generator)** | Turn any link or text into a downloadable QR code | HTML · CSS · JS |
 
 ## 🛠️ Tech I'm Learning
 
